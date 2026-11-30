@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SI Mobicare - Premier Mobile Repairing & Chip-Level Training Institute">
+    <meta name="keywords" content="SI Mobicare, mobile repairing course, chip level training, smartphone repair institute, eMMC training">
+    <title>SI Mobicare - Mobile Repairing & Training Institute</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/webfonts/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/jquery-simple-mobilemenu.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* 1. Make the section a relative container so we can position children absolutely */
+.home_bg {
+    position: relative;
+    /* Ensure content stays above the background images */
+    z-index: 1; 
+    overflow: hidden; /* Keep images inside */
+}
+
+/* 2. The container for the images, stretched to fill the section */
+.hero-carousel-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Puts the container BEHIND the text */
+}
+
+/* 3. Styles for the individual images */
+.hero-carousel-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image covers area without stretching */
+    opacity: 0; /* Start hidden */
+    transition: opacity 1s ease-in-out; /* Smooth crossfade */
+}
+
+/* 4. The class applied by JS to show the active image */
+.hero-carousel-container img.active {
+    opacity: 1;
+}
+
+/* 5. OPTIONAL: Add a dark overlay so the white text pops */
+.home_bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Adjust darkness here (0.4 is 40%) */
+    z-index: -1; /* Sits above images, below text */
+}
+
+/* Ensure text column has a higher z-index just in case */
+.home_bg .hero-text {
+    position: relative;
+    z-index: 2;
+}
+    </style>
+</head>
+<body>
+
+    <div class="top_header_banner">
+        <!-- START LOGO WITH CONTACT -->
+        <section class="logo-contact">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+                        <div class="single-top-contact">
+                            <i class="ti-mobile"></i>
+                            <h4><a href="tel:+919874918772">+91 9874918772</a></h4>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+                        <div class="single-top-contact">
+                            <i class="ti-email"></i>
+                            <h4><a href="mailto:info@simobicare.com">info@simobicare.com</a></h4>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+                        <div class="single-top-contact">
+                            <i class="ti-alarm-clock"></i>
+                            <h4>Mon - Sat: 9:30 AM - 7:00 PM</h4>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+                        <div class="top_social_profile">
+                            <ul>
+                                <li><a href="#" class="top_f_facebook" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                                <li><a href="#" class="top_f_twitter" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a></li>
+                                <li><a href="#" class="top_f_instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                                <li><a href="#" class="top_f_youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- START NAVBAR -->
+        <div id="navigation" class="navbar-light bg-faded site-navigation">
+            <div class="container">
+                <div class="row">
+                    <div class="col-20 align-self-center">
+                        <div class="site-logo">
+                            <a href="index.html" style="font-size: 24px; font-weight: 700; color: #1a2d62; text-decoration: none;">
+                                <i class="fa-solid fa-mobile-screen-button text-primary"></i> SI <span style="color:#2c7aff;">Mobicare</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-60 d-flex justify-content-center">
+                        <nav id="main-menu">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="course.html">Courses</a></li>
+                                <li><a href="service.html">Services</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-30 d-none d-xl-block text-end align-self-center">
+                        <div class="call_to_action">
+                            <a class="btn_two" href="contact.html">Book Free Demo</a>
+                        </div>
+                    </div>
+                    <ul class="mobile_menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="course.html">Courses</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- START HERO SECTION -->
+       <section class="home_bg" style="padding: 100px 0 90px;">
+    
+    <!-- START BACKGROUND CAROUSEL CONTAINER -->
+    <div class="hero-carousel-container">
+        <!-- NOTE: Update these image paths to your actual assets -->
+        <!-- The first image must have 'active' class initially -->
+        <img src="assets/images/banner/banner1.png" alt="SI Mobicare Lab 1" class="active">
+        <img src="assets/images/banner/banner2.png" alt="SI Mobicare Lab 2">
+        <img src="assets/images/banner/banner3.png" alt="SI Mobicare Lab 3">
+        <img src="assets/images/banner/banner4.png" alt="SI Mobicare Lab 4">
+    </div>
+    <!-- END BACKGROUND CAROUSEL CONTAINER -->
+
+    <!-- <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 col-sm-12 col-xs-12">
+                <div class="hero-text">
+                    <span style="background: rgba(44, 122, 255, 0.1); color: #2c7aff; padding: 6px 16px; border-radius: 30px; font-weight: 600; font-size: 14px; display: inline-block; margin-bottom: 15px;">
+                        <i class="fa-solid fa-microchip"></i> 100% Practical Lab Training
+                    </span>
+                    <h1 style="font-size: 46px; font-weight: 700; line-height: 1.2; margin-bottom: 20px; color: #fff;">
+                        Master Chip-Level <span style="color: #2c7aff;">Mobile Repairing</span> & Build Your Career
+                    </h1>
+                    <p style="font-size: 17px; margin-bottom: 30px; color: #f0f0f0;">
+                        Join SI Mobicare to learn advanced Android & iPhone hardware repair, micro-soldering, schematic reading, and UFS/eMMC programming directly on live motherboards.
+                    </p>
+                    <div class="home_btn d-flex flex-wrap gap-3">
+                        <a href="course.html" class="btn_one" style="background: #2c7aff; color: #fff; padding: 14px 30px; border-radius: 5px; font-weight: 600; text-decoration: none;">Explore Courses</a>
+                        <a href="service.html" class="btn_two" style="padding: 14px 30px; border-radius: 5px; font-weight: 600; text-decoration: none; background: rgba(255,255,255,0.2); color: #fff;">Repair Services</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-5 col-sm-12 col-xs-12 d-none d-lg-block">
+            </div>
+        </div>
+    </div> -->
+</section>
+    </div>
+
+    <!-- START FEATURES -->
+    <section class="marketing_content_area section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h4>Why SI Mobicare</h4>
+                <h1>Industry-Leading Mobile Repair Training</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-sm-6 col-xs-12">
+                    <div class="single_feature_one">
+                        <div class="sf_top">
+                            <i class="fa-solid fa-microscope"></i>
+                            <h2><a href="about.html">Modern ESD <br />Workstations</a></h2>
+                        </div>
+                        <p>Train on trinocular microscopes, quick 861DW SMD stations, DC power supplies, and thermal cameras.</p>
+                        <a href="about.html">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 col-xs-12">
+                    <div class="single_feature_one">
+                        <div class="sf_top">
+                            <i class="fa-solid fa-microchip"></i>
+                            <h2><a href="course.html">Live Dead-Phone <br />Troubleshooting</a></h2>
+                        </div>
+                        <p>Practice fault-finding on dead smartphones, water-damaged boards, CPU reballing, and double-decker ICs.</p>
+                        <a href="course.html">View Syllabus <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 col-xs-12">
+                    <div class="single_feature_one">
+                        <div class="sf_top">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <h2><a href="contact.html">100% Job & Shop <br />Setup Support</a></h2>
+                        </div>
+                        <p>Get ISO certification, wholesale spare-parts vendor connections, and lifetime technical backup.</p>
+                        <a href="contact.html">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- START POPULAR COURSES -->
+    <div class="best-course section-padding" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="section-title">
+                <h4>Job-Oriented Programs</h4>
+                <h1>Our Popular Training Courses</h1>
+            </div>
+            <div class="course-list row">
+                <div class="col-xl-4 col-lg-4 col-md-6 col-12">
+                    <div class="course-item d-flex">
+                        <div class="course-inner">
+                            <div class="course-img">
+                                <img src="assets/images/course/1.jpg" alt="Basic to Advance Mobile Repair" loading="lazy">
+                                <div class="course-price">45 Days</div>
+                            </div>
+                            <div class="course-content">
+                                <div class="ccategory"><a href="course.html">Hardware & Software</a></div>
+                                <h3><a href="course.html">Complete Basic to Advance Smartphone Repairing</a></h3>
+                                <div class="cmeta">
+                                    <span><i class="fa-solid fa-book-open text-primary"></i> 40 Modules</span>
+                                    <span class="cmtime"><i class="fa-regular fa-clock text-primary"></i> 3 Hrs/Day</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="course-hover align-self-center">
+                            <div class="chover_content">
+                                <div class="ccategory"><a href="course.html">Hardware & Software</a></div>
+                                <h3><a href="course.html">Complete Basic to Advance Smartphone Repairing</a></h3>
+                                <p>Covers component testing, display OCA glass replacement, charging/network faults, and flashing.</p>
+                                <div class="text-center">
+                                    <a href="contact.html" class="cta"><span>Enroll Now</span>
+                                        <svg width="13px" height="10px" viewBox="0 0 13 10"><path d="M1,5 L11,5"></path><polyline points="8 1 12 5 8 9"></polyline></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6 col-12">
+                    <div class="course-item d-flex">
+                        <div class="course-inner">
+                            <div class="course-img">
+                                <img src="assets/images/course/2.jpg" alt="Chip Level Master" loading="lazy">
+                                <div class="course-price">30 Days</div>
+                            </div>
+                            <div class="course-content">
+                                <div class="ccategory"><a href="course.html">Chip-Level Master</a></div>
+                                <h3><a href="course.html">Advanced IC Reballing, Schematic & CPU Level Course</a></h3>
+                                <div class="cmeta">
+                                    <span><i class="fa-solid fa-book-open text-primary"></i> 30 Modules</span>
+                                    <span class="cmtime"><i class="fa-regular fa-clock text-primary"></i> 4 Hrs/Day</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="course-hover align-self-center">
+                            <div class="chover_content">
+                                <div class="ccategory"><a href="course.html">Chip-Level Master</a></div>
+                                <h3><a href="course.html">Advanced IC Reballing, Schematic & CPU Level Course</a></h3>
+                                <p>Master Borneo schematics, dual-decker CPU/RAM reballing, black-pasted IC removal, and short-killer diagnosis.</p>
+                                <div class="text-center">
+                                    <a href="contact.html" class="cta"><span>Enroll Now</span>
+                                        <svg width="13px" height="10px" viewBox="0 0 13 10"><path d="M1,5 L11,5"></path><polyline points="8 1 12 5 8 9"></polyline></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-4 col-lg-4 col-md-6 col-12">
+                    <div class="course-item d-flex">
+                        <div class="course-inner">
+                            <div class="course-img">
+                                <img src="assets/images/course/3.jpg" alt="eMMC & UFS Programming" loading="lazy">
+                                <div class="course-price">15 Days</div>
+                            </div>
+                            <div class="course-content">
+                                <div class="ccategory"><a href="course.html">Software & UFS</a></div>
+                                <h3><a href="course.html">eMMC, UFS Programming & iPhone FaceID/TrueTone</a></h3>
+                                <div class="cmeta">
+                                    <span><i class="fa-solid fa-book-open text-primary"></i> 20 Modules</span>
+                                    <span class="cmtime"><i class="fa-regular fa-clock text-primary"></i> 3 Hrs/Day</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="course-hover align-self-center">
+                            <div class="chover_content">
+                                <div class="ccategory"><a href="course.html">Software & UFS</a></div>
+                                <h3><a href="course.html">eMMC, UFS Programming & iPhone FaceID/TrueTone</a></h3>
+                                <p>Hands-on with Easy JTAG Plus, UFI Box, UnlockTool, JC V1SE programmer, and dead boot repair.</p>
+                                <div class="text-center">
+                                    <a href="contact.html" class="cta"><span>Enroll Now</span>
+                                        <svg width="13px" height="10px" viewBox="0 0 13 10"><path d="M1,5 L11,5"></path><polyline points="8 1 12 5 8 9"></polyline></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- START COUNTER -->
+    <section class="count_area counter_feature">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single-counter count_one">
+                        <span class="ti-user sc_one"></span>
+                        <h2 class="counter-num">1500+</h2>
+                        <p>Trained Technicians</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single-counter count_two">
+                        <span class="ti-settings sc_two"></span>
+                        <h2 class="counter-num">12500+</h2>
+                        <p>Devices Repaired</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single-counter count_three">
+                        <span class="ti-medall-alt sc_three"></span>
+                        <h2 class="counter-num">100%</h2>
+                        <p>Practical Lab</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single-counter count_four">
+                        <span class="ti-briefcase sc_four"></span>
+                        <h2 class="counter-num">850+</h2>
+                        <p>Own Shops Launched</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- START FOOTER -->
+    <div class="footer section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <a href="index.html" style="font-size: 24px; font-weight: 700; color: #1a2d62; text-decoration: none;">
+                            <i class="fa-solid fa-mobile-screen-button text-primary"></i> SI <span style="color:#2c7aff;">Mobicare</span>
+                        </a>
+                        <p style="margin-top: 15px;">SI Mobicare is a premier mobile repairing training institute and multi-brand chip-level repair center dedicated to creating skilled smartphone engineers.</p>
+                    </div>
+                    <div class="foot_social">
+                        <ul>
+                            <li><a href="#" class="top_f_facebook" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                            <li><a href="#" class="top_f_twitter" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a></li>
+                            <li><a href="#" class="top_f_instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#" class="top_f_youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="course.html">All Courses</a></li>
+                            <li><a href="service.html">Repair Services</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>Popular Courses</h4>
+                        <ul>
+                            <li><a href="course.html">Basic to Advance Repair</a></li>
+                            <li><a href="course.html">Chip-Level CPU Reballing</a></li>
+                            <li><a href="course.html">eMMC & UFS Programming</a></li>
+                            <li><a href="course.html">iPhone Logic Board Repair</a></li>
+                            <li><a href="course.html">OCA Display Glass Work</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>Contact Info</h4>
+                        <div class="sf_contact">
+                            <span class="ti-mobile"></span>
+                            <h3>Phone Number</h3>
+                            <p><a href="tel:+919874918772" style="color:inherit;">+91 9874918772</a></p>
+                        </div>
+                        <div class="sf_contact">
+                            <span class="ti-email"></span>
+                            <h3>Email Address</h3>
+                            <p>info@simobicare.com</p>
+                        </div>
+                        <div class="sf_contact">
+                            <span class="ti-map"></span>
+                            <h3>Institute Address</h3>
+                            <p>xxxxxxxxxxxxx Road, dummy address</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row fc">
+                <div class="col-lg-6 col-sm-6 col-xs-12">
+                    <div class="footer_copyright">
+                        <p>&copy; 2026 SI Mobicare. All Rights Reserved.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-sm-6 col-xs-12">
+                    <div class="footer_menu">
+                        <ul>
+                            <li><a href="about.html">Terms of Use</a></li>
+                            <li><a href="about.html">Privacy Policy</a></li>
+                            <li><a href="contact.html">Student Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery-1.12.4.min.js" defer></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js" defer></script>
+    <script src="assets/js/jquery-simple-mobilemenu.js" defer></script>
+    <script src="assets/js/scrolltopcontrol.js" defer></script>
+    <script src="assets/js/scripts.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    // Select all images within the carousel container
+    const slides = document.querySelectorAll('.hero-carousel-container img');
+    let currentSlide = 0;
+    const slideInterval = 5000; // Time in milliseconds (5 seconds)
+
+    function nextSlide() {
+        // 1. Remove 'active' class from current image
+        slides[currentSlide].classList.remove('active');
+        
+        // 2. Calculate next slide index (loop back to 0 if at end)
+        currentSlide = (currentSlide + 1) % slides.length;
+        
+        // 3. Add 'active' class to next image
+        slides[currentSlide].classList.add('active');
+    }
+
+    // Start the automatic slideshow only if more than one image exists
+    if (slides.length > 1) {
+        // Set initial state (opacity transition needs a moment, 
+        // so we ensure the first is set immediately by CSS, 
+        // but subsequent are handled by JS loop)
+        
+        // Run nextSlide immediately to set up interval timing
+        // The CSS already handles the first image being active due to HTML class placement
+        
+        // Initialize interval
+        setInterval(nextSlide, slideInterval);
+    }
+});
+    </script>
+</body>
+</html>
